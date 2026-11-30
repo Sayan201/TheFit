@@ -27,8 +27,8 @@ been checked.
 
 ### Morphe Manager / Morphe CLI
 
-1. Download `patches-<version>.mpp` from the [Releases](../../releases) page
-   (current: `patches-1.2.0.mpp`).
+1. Download `patches-<version>.mpp` from the
+   [Releases page](https://github.com/Sayan201/TheFit/releases) (current: `patches-1.2.0.mpp`).
 2. Add it as a patch bundle in your Morphe client (or pass it to the CLI).
 3. Select **Da Fit** as the target app and enable **Remove ads**.
 4. Patch, then install the patched APK.
