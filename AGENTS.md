@@ -50,3 +50,7 @@ apktool b build/dafit -o build/dafit-unsigned.apk
 - **`.github/workflows/build-morphe-patch.yml`**: Triggers on push to `main` touching `patches/**`, `gradle/**`, Gradle files, or workflow itself (+ `workflow_dispatch`). Builds `.mpp`, uploads artifact, creates/updates `v<version>` GitHub Release.
 - **`.github/workflows/repack-dafit.yml`**: Triggers on `input/**`, `scripts/**`, or workflow itself (+ `workflow_dispatch` with `apk` input). Decompiles (falls back to `-r` raw resources if aapt2 hits vendor conflicts), runs `patch_dafit.py`, zipaligns, signs with throwaway key, uploads artifact.
 - **`.github/workflows/build-apk.yml`**: Legacy workflow that unzips and builds `FireBoltSync-Android-Project.zip` on every push to `main`.
+
+## Maintenance Rule (Required)
+
+- **Always keep `AGENTS.md` up to date**: Any modification to this repo — including dev/prerelease bumps, version or supported Da Fit target changes, patch/fingerprint edits, `patch_dafit.py` updates, or CI/workflow changes — MUST update this file in the same commit with the latest verified info. Keep it compact and token-efficient.
